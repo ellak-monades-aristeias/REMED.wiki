@@ -8,5 +8,5 @@ Our design is available [here](https://github.com/ellak-monades-aristeias/REMED/
 
 You can read our [manual](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/Deliverable_App%20implementation%20for%20Android4.4%20and%20above%20%E2%80%93%20User%20Manual.md) and test the [app](https://github.com/ellak-monades-aristeias/REMED/tree/master/android_app/Remed/mobile).
 
-the results of our first [evaluation](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/Deliverable_Testing%20%E2%80%93%20evaluation%20with%2010%20users.md) with (friends and family, of course). 
+The results of our first [evaluation](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/Deliverable_Testing%20%E2%80%93%20evaluation%20with%2010%20users.md) with (friends and family, of course). 
 
