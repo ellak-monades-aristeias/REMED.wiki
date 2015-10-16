@@ -11,7 +11,7 @@ We followed the typical approach (as depicted below) for the release of the app.
 
 Our design is available [here](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/REMED_del_1_design.md).
 
-You can read our [manual](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/Deliverable_App%20implementation%20for%20Android4.4%20and%20above%20%E2%80%93%20User%20Manual.md) and test the [app](https://github.com/ellak-monades-aristeias/REMED/tree/master/android_app/Remed/mobile).
+You can read our [manual](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/Deliverable_App%20implementation%20for%20Android4.4%20and%20above%20%E2%80%93%20User%20Manual.md) and test the [app](https://github.com/ellak-monades-aristeias/REMED/tree/master/android_app/Remed/mobile) and let us know what do you think.
 
 ![REMED evaluation](https://github.com/ellak-monades-aristeias/REMED/blob/master/figures/evaluation.jpg)
 The results of our first [evaluation](https://github.com/ellak-monades-aristeias/REMED/blob/master/deliverables/Deliverable_Testing%20%E2%80%93%20evaluation%20with%2010%20users.md) with (friends and family, of course). 
